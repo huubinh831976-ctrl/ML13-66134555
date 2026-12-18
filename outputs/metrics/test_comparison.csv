@@ -1,0 +1,7 @@
+﻿mo_hinh,tap_huan_luyen,so_dac_trung,test_mae,test_rmse,test_r2,residual_mean,giam_mae_vs_naive_pct,giam_rmse_vs_naive_pct
+Baseline Naive (cnt(t)),Không huấn luyện,1,943.8286,1381.5414,0.5148,-39.4286,0.0,0.0
+Seasonal Naive tuần (cnt(t-6)),Không huấn luyện,1,1387.019,1985.2584,-0.002,-398.4476,-46.96,-43.7
+LR(L=28) (chỉ lag),Train,28,896.8852,1332.7589,0.5484,-291.3099,4.97,3.53
+LR(L=28) (chỉ lag),Train + Val (Refit),28,915.6501,1357.9282,0.5312,-346.6895,2.99,1.71
+"LR(L=5 + roll(7,14))",Train,7,896.245,1333.8401,0.5477,-235.7007,5.04,3.45
+"LR(L=5 + roll(7,14)) [CHÍNH THỨC]",Train + Val (Refit),7,893.3122,1345.9068,0.5395,-292.3259,5.35,2.58

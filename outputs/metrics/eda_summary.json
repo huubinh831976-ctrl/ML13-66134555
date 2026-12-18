@@ -1,0 +1,183 @@
+{
+  "n_rows": 731,
+  "date_min": "2011-01-01",
+  "date_max": "2012-12-31",
+  "missing_values_total": 0,
+  "cnt_missing": 0,
+  "duplicate_dates": 0,
+  "missing_dates_count": 0,
+  "is_continuous": true,
+  "dropped_leakage_columns": [
+    "casual",
+    "registered"
+  ],
+  "descriptive_stats": {
+    "all_2011_2012": {
+      "count": 731,
+      "mean": 4504.3488372093025,
+      "std": 1937.2114516187676,
+      "min": 22.0,
+      "q25": 3152.0,
+      "median": 4548.0,
+      "q75": 5956.0,
+      "max": 8714.0,
+      "iqr": 2804.0,
+      "skew": -0.04735278011900183
+    },
+    "year_2011": {
+      "count": 365,
+      "mean": 3405.7616438356163,
+      "std": 1378.7536658345591,
+      "min": 431.0,
+      "q25": 2132.0,
+      "median": 3740.0,
+      "q75": 4586.0,
+      "max": 6043.0,
+      "iqr": 2454.0,
+      "skew": -0.3606525253014447
+    },
+    "year_2012": {
+      "count": 366,
+      "mean": 5599.934426229508,
+      "std": 1788.6678676863905,
+      "min": 22.0,
+      "q25": 4369.0,
+      "median": 5927.0,
+      "q75": 7011.25,
+      "max": 8714.0,
+      "iqr": 2642.25,
+      "skew": -0.7044754083423327
+    }
+  },
+  "growth_2012_vs_2011": {
+    "mean_pct": 64.43,
+    "median_pct": 58.48
+  },
+  "season_stats": {
+    "Mùa 1 (Xuân/UCI)": {
+      "count": 181,
+      "mean": 2604.1325966850827,
+      "std": 1399.942119473515,
+      "min": 431.0,
+      "q25": 1538.0,
+      "median": 2209.0,
+      "q75": 3456.0,
+      "max": 7836.0,
+      "iqr": 1918.0,
+      "skew": 0.8853243321336821
+    },
+    "Mùa 2 (Hè/UCI)": {
+      "count": 184,
+      "mean": 4992.33152173913,
+      "std": 1695.977234576908,
+      "min": 795.0,
+      "q25": 4003.0,
+      "median": 4941.5,
+      "q75": 6377.0,
+      "max": 8362.0,
+      "iqr": 2374.0,
+      "skew": -0.26361447839244967
+    },
+    "Mùa 3 (Thu/UCI)": {
+      "count": 188,
+      "mean": 5644.303191489362,
+      "std": 1459.8003814126942,
+      "min": 1115.0,
+      "q25": 4586.5,
+      "median": 5353.5,
+      "q75": 6929.25,
+      "max": 8714.0,
+      "iqr": 2342.75,
+      "skew": -0.09623353021418106
+    },
+    "Mùa 4 (Đông/UCI)": {
+      "count": 178,
+      "mean": 4728.162921348315,
+      "std": 1699.6152610086685,
+      "min": 22.0,
+      "q25": 3615.5,
+      "median": 4634.5,
+      "q75": 5624.5,
+      "max": 8555.0,
+      "iqr": 2009.0,
+      "skew": 0.09252268960746655
+    }
+  },
+  "autocorrelation_lag1_to_14": {
+    "lag_1": 0.8486,
+    "lag_2": 0.7846,
+    "lag_3": 0.7535,
+    "lag_4": 0.7456,
+    "lag_5": 0.7532,
+    "lag_6": 0.7695,
+    "lag_7": 0.7566,
+    "lag_8": 0.7465,
+    "lag_9": 0.7321,
+    "lag_10": 0.7294,
+    "lag_11": 0.7189,
+    "lag_12": 0.7174,
+    "lag_13": 0.7182,
+    "lag_14": 0.7389
+  },
+  "split_info": {
+    "strategy": "Chia tuần tự theo thời gian (Chronological Split) + Temporal Embargo 1 ngày",
+    "warmup_days": 30,
+    "embargo_days": 1,
+    "supervised_total": 701,
+    "target_ratios": {
+      "train": 0.7,
+      "validation": 0.15,
+      "test": 0.15
+    },
+    "train": {
+      "count": 489,
+      "ratio": 0.6996,
+      "date_t_min": "2011-01-30",
+      "date_t_max": "2012-06-01",
+      "date_target_min": "2011-01-31",
+      "date_target_max": "2012-06-02"
+    },
+    "validation": {
+      "count": 105,
+      "ratio": 0.1502,
+      "date_t_min": "2012-06-03",
+      "date_t_max": "2012-09-15",
+      "date_target_min": "2012-06-04",
+      "date_target_max": "2012-09-16"
+    },
+    "test": {
+      "count": 105,
+      "ratio": 0.1502,
+      "date_t_min": "2012-09-17",
+      "date_t_max": "2012-12-30",
+      "date_target_min": "2012-09-18",
+      "date_target_max": "2012-12-31"
+    },
+    "date_target_overlaps": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    }
+  },
+  "leakage_audit": {
+    "status": "PASS",
+    "checked_sample_rows": 27,
+    "checked_lag_columns": 30,
+    "checked_rolling_windows": [
+      7,
+      14
+    ],
+    "train_max_date_target": "2012-06-02",
+    "val_min_date_t": "2012-06-03",
+    "val_max_date_target": "2012-09-16",
+    "test_min_date_t": "2012-09-17"
+  },
+  "train_val_cnt_bounds": {
+    "min": 605.0,
+    "max": 8714.0,
+    "mean": 4482.718855218855,
+    "median": 4453.5,
+    "q25": 3268.25,
+    "q75": 5808.75
+  }
+}

@@ -1,0 +1,11 @@
+﻿hang,date_target,thu_t1,cnt_t,cnt_thuc_te,du_bao_lr,sai_so,abs_error,bien_dong_vs_ngay_t,weathersit_t1,thoi_tiet_t1,temp_t1_c,hum_t1_pct,windspeed_t1_kmh,holiday_t1,workingday_t1,nhan_xet_ngan
+1,2012-10-29,Thứ 2,4459.0,22.0,6156.07,-6134.07,6134.07,-4437.0,3,3 - Mưa / Tuyết nhẹ,18.04,88.0,24.0,0,1,"Sụt giảm đột ngột (-4,437 so với ngày t); thời tiết rất xấu (mưa/tuyết/bão); gió mạnh (24.0 km/h)"
+2,2012-10-07,Chủ nhật,7965.0,3510.0,7463.08,-3953.08,3953.08,-4455.0,2,2 - Sương mù / Nhiều mây,17.05,70.83,9.46,0,0,"Sụt giảm đột ngột (-4,455 so với ngày t); cuối tuần"
+3,2012-10-30,Thứ 3,22.0,1096.0,4397.02,-3301.02,3301.02,1074.0,2,2 - Sương mù / Nhiều mây,13.05,82.55,14.27,0,1,"Thấp hơn dự báo (hồi phục chậm sau cú sốc, +1,074 so với ngày t); trời âm u ẩm cao (83%)"
+4,2012-09-18,Thứ 3,6869.0,4073.0,7199.94,-3126.94,3126.94,-2796.0,2,2 - Sương mù / Nhiều mây,25.56,87.25,23.96,0,1,"Sụt giảm đột ngột (-2,796 so với ngày t); trời âm u ẩm cao (87%); gió mạnh (24.0 km/h)"
+5,2012-11-22,Thứ 5,5146.0,2425.0,5498.64,-3073.64,3073.64,-2721.0,1,1 - Quang / Ít mây,13.94,58.04,3.54,1,0,"Sụt giảm đột ngột (-2,721 so với ngày t); trùng ngày lễ"
+6,2012-10-28,Chủ nhật,7852.0,4459.0,7332.23,-2873.23,2873.23,-3393.0,2,2 - Sương mù / Nhiều mây,19.58,69.46,26.67,0,0,"Sụt giảm đột ngột (-3,393 so với ngày t); gió mạnh (26.7 km/h); cuối tuần"
+7,2012-12-24,Thứ 2,1787.0,920.0,3678.51,-2758.51,2758.51,-867.0,2,2 - Sương mù / Nhiều mây,9.48,79.13,5.17,0,1,Sụt giảm đột ngột (-867 so với ngày t); trời âm u ẩm cao (79%); trời lạnh (9.5°C)
+8,2012-12-26,Thứ 4,1013.0,441.0,3112.08,-2671.08,2671.08,-572.0,3,3 - Mưa / Tuyết nhẹ,9.98,82.33,21.21,0,1,Sụt giảm đột ngột (-572 so với ngày t); thời tiết rất xấu (mưa/tuyết/bão); trời lạnh (10.0°C)
+9,2012-12-22,Thứ 7,3623.0,1749.0,4396.6,-2647.6,2647.6,-1874.0,1,1 - Quang / Ít mây,10.9,44.12,27.29,0,0,"Sụt giảm đột ngột (-1,874 so với ngày t); gió mạnh (27.3 km/h); cuối tuần"
+10,2012-10-02,Thứ 3,6778.0,4639.0,7157.12,-2518.12,2518.12,-2139.0,3,3 - Mưa / Tuyết nhẹ,24.22,87.17,7.0,0,1,"Sụt giảm đột ngột (-2,139 so với ngày t); thời tiết rất xấu (mưa/tuyết/bão)"

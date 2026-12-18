@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Ngày bình thường trong tập Test (t = 2012-10-15 -> 2012-10-16)",
+    "date_t": "2012-10-15",
+    "date_target": "2012-10-16",
+    "cnt_t": 5875.0,
+    "pred_linear_cnt": 6403.29,
+    "pred_naive_cnt": 5875.0,
+    "ci_rmse_low": 5057.4,
+    "ci_rmse_high": 7749.2,
+    "actual_cnt": 7534.0,
+    "error_linear": 1130.71
+  },
+  {
+    "name": "Ngày cú sốc siêu bão Sandy (t = 2012-10-28 -> 2012-10-29)",
+    "date_t": "2012-10-28",
+    "date_target": "2012-10-29",
+    "cnt_t": 4459.0,
+    "pred_linear_cnt": 6156.07,
+    "pred_naive_cnt": 4459.0,
+    "ci_rmse_low": 4810.2,
+    "ci_rmse_high": 7502.0,
+    "actual_cnt": 22.0,
+    "error_linear": -6134.07
+  },
+  {
+    "name": "Dự báo ngày ngoài tập dữ liệu (t = 2012-12-31 -> 2013-01-01)",
+    "date_t": "2012-12-31",
+    "date_target": "2013-01-01",
+    "cnt_t": 2729.0,
+    "pred_linear_cnt": 2524.97,
+    "pred_naive_cnt": 2729.0,
+    "ci_rmse_low": 1179.1,
+    "ci_rmse_high": 3870.9,
+    "actual_cnt": null,
+    "error_linear": null
+  }
+]

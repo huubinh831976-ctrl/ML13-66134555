@@ -1,0 +1,70 @@
+{
+  "project": {
+    "school": "Trường Đại học Nha Trang – Khoa Công nghệ Thông tin",
+    "course": "Đồ án Cơ sở ngành – Ngành Khoa học Máy tính",
+    "advisor": "Thầy Mai Cường Thọ",
+    "student": "Nguyễn Nhất Vũ — MSSV: 66134555 — Lớp: 66 KHMT",
+    "code": "ML13",
+    "group": "Chuỗi thời gian",
+    "title": "Dự báo số lượt thuê xe đạp ngày kế tiếp bằng hồi quy tuyến tính với đặc trưng trễ"
+  },
+  "best_model_name": "LR(L=5 + roll(7,14))",
+  "lag_L": 5,
+  "rolling_windows": [
+    7,
+    14
+  ],
+  "feature_names": [
+    "cnt_lag_0",
+    "cnt_lag_1",
+    "cnt_lag_2",
+    "cnt_lag_3",
+    "cnt_lag_4",
+    "rolling_mean_7_t",
+    "rolling_mean_14_t"
+  ],
+  "required_history": 14,
+  "lag_only_model_name": "LR(L=28)",
+  "lag_only_feature_names": [
+    "cnt_lag_0",
+    "cnt_lag_1",
+    "cnt_lag_2",
+    "cnt_lag_3",
+    "cnt_lag_4",
+    "cnt_lag_5",
+    "cnt_lag_6",
+    "cnt_lag_7",
+    "cnt_lag_8",
+    "cnt_lag_9",
+    "cnt_lag_10",
+    "cnt_lag_11",
+    "cnt_lag_12",
+    "cnt_lag_13",
+    "cnt_lag_14",
+    "cnt_lag_15",
+    "cnt_lag_16",
+    "cnt_lag_17",
+    "cnt_lag_18",
+    "cnt_lag_19",
+    "cnt_lag_20",
+    "cnt_lag_21",
+    "cnt_lag_22",
+    "cnt_lag_23",
+    "cnt_lag_24",
+    "cnt_lag_25",
+    "cnt_lag_26",
+    "cnt_lag_27"
+  ],
+  "test_mae": 893.3122,
+  "test_rmse": 1345.9068,
+  "test_r2": 0.5395,
+  "domain_bounds": {
+    "min": 605.0,
+    "max": 8714.0,
+    "mean": 4482.718855218855,
+    "median": 4453.5,
+    "q25": 3268.25,
+    "q75": 5808.75
+  },
+  "equation": "y_hat(t+1) = 187.9152 + 0.2887*cnt(t) - 0.0320*cnt(t-1) - 0.0606*cnt(t-2) - 0.0843*cnt(t-3) - 0.0340*cnt(t-4) + 0.3284*roll7(t) + 0.5641*roll14(t)"
+}

@@ -1,0 +1,270 @@
+{
+  "project": {
+    "school": "Trường Đại học Nha Trang – Khoa Công nghệ Thông tin",
+    "course": "Đồ án Cơ sở ngành – Ngành Khoa học Máy tính",
+    "advisor": "Thầy Mai Cường Thọ",
+    "student": "Nguyễn Nhất Vũ — MSSV: 66134555 — Lớp: 66 KHMT",
+    "code": "ML13",
+    "group": "Chuỗi thời gian",
+    "title": "Dự báo số lượt thuê xe đạp ngày kế tiếp bằng hồi quy tuyến tính với đặc trưng trễ"
+  },
+  "metric_verification_vs_sklearn": {
+    "max_diff_mae": 0.0,
+    "max_diff_rmse": 0.0,
+    "max_diff_r2": 0.0
+  },
+  "leakage_audit": {
+    "status": "PASS",
+    "checked_sample_rows": 27,
+    "checked_lag_columns": 30,
+    "checked_rolling_windows": [
+      7,
+      14
+    ],
+    "train_max_date_target": "2012-06-02",
+    "val_min_date_t": "2012-06-03",
+    "val_max_date_target": "2012-09-16",
+    "test_min_date_t": "2012-09-17"
+  },
+  "validation_selection": {
+    "best_overall": "LR(L=5 + roll(7,14))",
+    "best_overall_val_mae": 645.7063,
+    "best_overall_val_rmse": 803.0694,
+    "best_lag_only": "LR(L=28)",
+    "best_mae_model": "LR(L=21)",
+    "val_baselines": {
+      "naive_mae": 691.8285714285714,
+      "naive_rmse": 958.7204866010591,
+      "naive_r2": -0.28506869590859907,
+      "snaive_mae": 835.5333333333333,
+      "snaive_rmse": 1108.202848029616,
+      "snaive_r2": -0.7170417401435061
+    }
+  },
+  "linear_coefficients": {
+    "intercept_original": 187.91520721043253,
+    "intercept_standardized": 4494.025252525254,
+    "verification_max_abs_diff": 1.8189894035458565e-12,
+    "equation": "y_hat(t+1) = 187.9152 + 0.2887*cnt(t) - 0.0320*cnt(t-1) - 0.0606*cnt(t-2) - 0.0843*cnt(t-3) - 0.0340*cnt(t-4) + 0.3284*roll7(t) + 0.5641*roll14(t)",
+    "features": [
+      {
+        "feature": "cnt_lag_0",
+        "short_label": "cnt(t)",
+        "vietnamese_name": "Số lượt thuê ngày hiện tại t (đã biết)",
+        "coef_original": 0.28871456386195987,
+        "coef_standardized": 515.0796678601941,
+        "abs_coef_standardized": 515.0796678601941,
+        "train_mean": 4482.718855218855,
+        "train_std": 1784.0446320763504
+      },
+      {
+        "feature": "cnt_lag_1",
+        "short_label": "cnt(t-1)",
+        "vietnamese_name": "Số lượt thuê ngày t-1",
+        "coef_original": -0.03196308198429656,
+        "coef_standardized": -57.1235201580796,
+        "abs_coef_standardized": 57.1235201580796,
+        "train_mean": 4476.619528619529,
+        "train_std": 1787.1718436333626
+      },
+      {
+        "feature": "cnt_lag_2",
+        "short_label": "cnt(t-2)",
+        "vietnamese_name": "Số lượt thuê ngày t-2",
+        "coef_original": -0.060645000867693845,
+        "coef_standardized": -108.10391159397801,
+        "abs_coef_standardized": 108.10391159397801,
+        "train_mean": 4459.695286195286,
+        "train_std": 1782.5692150590103
+      },
+      {
+        "feature": "cnt_lag_3",
+        "short_label": "cnt(t-3)",
+        "vietnamese_name": "Số lượt thuê ngày t-3",
+        "coef_original": -0.08428125074195883,
+        "coef_standardized": -150.53588289330136,
+        "abs_coef_standardized": 150.53588289330136,
+        "train_mean": 4448.095959595959,
+        "train_std": 1786.1135373298173
+      },
+      {
+        "feature": "cnt_lag_4",
+        "short_label": "cnt(t-4)",
+        "vietnamese_name": "Số lượt thuê ngày t-4",
+        "coef_original": -0.03399425573313198,
+        "coef_standardized": -60.84373286520585,
+        "abs_coef_standardized": 60.84373286520585,
+        "train_mean": 4437.570707070707,
+        "train_std": 1789.8239438701828
+      },
+      {
+        "feature": "rolling_mean_7_t",
+        "short_label": "roll7(t)",
+        "vietnamese_name": "Trung bình trượt 7 ngày kết thúc tại ngày t",
+        "coef_original": 0.32839884275279113,
+        "coef_standardized": 530.5929978798797,
+        "abs_coef_standardized": 530.5929978798797,
+        "train_mean": 4449.736652236653,
+        "train_std": 1615.6969172978918
+      },
+      {
+        "feature": "rolling_mean_14_t",
+        "short_label": "roll14(t)",
+        "vietnamese_name": "Trung bình trượt 14 ngày kết thúc tại ngày t",
+        "coef_original": 0.5640976431760668,
+        "coef_standardized": 898.4773858546151,
+        "abs_coef_standardized": 898.4773858546151,
+        "train_mean": 4413.922438672439,
+        "train_std": 1592.7692602930827
+      }
+    ]
+  },
+  "test_metrics": {
+    "baseline_naive": {
+      "mae": 943.8285714285714,
+      "rmse": 1381.5413614269148,
+      "r2": 0.5147695329188907,
+      "residual_mean": -39.42857142857143,
+      "residual_std": 1387.602046539439,
+      "residual_min": -4455.0,
+      "residual_max": 4470.0,
+      "residual_abs_p95": 2905.5999999999995
+    },
+    "seasonal_naive_weekly": {
+      "mae": 1387.0190476190476,
+      "rmse": 1985.2583830874628,
+      "r2": -0.001969163270099328,
+      "residual_mean": -398.44761904761907,
+      "residual_std": 1954.1904825122326,
+      "residual_min": -7036.0,
+      "residual_max": 5237.0,
+      "residual_abs_p95": 4373.999999999997
+    },
+    "best_lag_only_refit": {
+      "mae": 915.6501107720246,
+      "rmse": 1357.9281719919065,
+      "r2": 0.5312148179366775,
+      "residual_mean": -346.68951109639244,
+      "residual_std": 1319.2232812210566,
+      "residual_min": -5962.842336497632,
+      "residual_max": 1803.323924650168,
+      "residual_abs_p95": 2831.407233891918
+    },
+    "best_overall_train_fit": {
+      "mae": 896.2449516764317,
+      "rmse": 1333.8401364504962,
+      "r2": 0.5476986938889584,
+      "residual_mean": -235.70068647044147,
+      "residual_std": 1319.1465155997878,
+      "residual_min": -6051.129364022734,
+      "residual_max": 1909.3302626354289,
+      "residual_abs_p95": 2801.6677495750705
+    },
+    "best_overall_refit_official": {
+      "mae": 893.3122248839894,
+      "rmse": 1345.9068081645694,
+      "r2": 0.5394781309158194,
+      "residual_mean": -292.3258881498879,
+      "residual_std": 1320.0783947256016,
+      "residual_min": -6134.072432120533,
+      "residual_max": 1867.5494405751379,
+      "residual_abs_p95": 2850.2881275101895
+    }
+  },
+  "test_improvement_vs_naive": {
+    "mae_reduction_cnt": 50.5163,
+    "mae_reduction_pct": 5.35,
+    "rmse_reduction_cnt": 35.6346,
+    "rmse_reduction_pct": 2.58
+  },
+  "worked_example": {
+    "test_row_index": 91,
+    "date_t": "2012-12-17",
+    "date_target": "2012-12-18",
+    "intercept_original": 187.9152,
+    "terms": [
+      {
+        "feature": "cnt_lag_0",
+        "short_label": "cnt(t)",
+        "vietnamese_name": "Số lượt thuê ngày hiện tại t (đã biết)",
+        "x_value": 4585.0,
+        "coef_original": 0.288715,
+        "contribution": 1323.76
+      },
+      {
+        "feature": "cnt_lag_1",
+        "short_label": "cnt(t-1)",
+        "vietnamese_name": "Số lượt thuê ngày t-1",
+        "x_value": 3786.0,
+        "coef_original": -0.031963,
+        "contribution": -121.01
+      },
+      {
+        "feature": "cnt_lag_2",
+        "short_label": "cnt(t-2)",
+        "vietnamese_name": "Số lượt thuê ngày t-2",
+        "x_value": 5047.0,
+        "coef_original": -0.060645,
+        "contribution": -306.08
+      },
+      {
+        "feature": "cnt_lag_3",
+        "short_label": "cnt(t-3)",
+        "vietnamese_name": "Số lượt thuê ngày t-3",
+        "x_value": 5611.0,
+        "coef_original": -0.084281,
+        "contribution": -472.9
+      },
+      {
+        "feature": "cnt_lag_4",
+        "short_label": "cnt(t-4)",
+        "vietnamese_name": "Số lượt thuê ngày t-4",
+        "x_value": 5532.0,
+        "coef_original": -0.033994,
+        "contribution": -188.06
+      },
+      {
+        "feature": "rolling_mean_7_t",
+        "short_label": "roll7(t)",
+        "vietnamese_name": "Trung bình trượt 7 ngày kết thúc tại ngày t",
+        "x_value": 5054.43,
+        "coef_original": 0.328399,
+        "contribution": 1659.87
+      },
+      {
+        "feature": "rolling_mean_14_t",
+        "short_label": "roll14(t)",
+        "vietnamese_name": "Trung bình trượt 14 ngày kết thúc tại ngày t",
+        "x_value": 5148.5,
+        "coef_original": 0.564098,
+        "contribution": 2904.26
+      }
+    ],
+    "y_actual": 5557.0,
+    "y_pred_linear": 4987.75,
+    "residual_linear": 569.25,
+    "abs_error_linear": 569.25,
+    "y_pred_naive": 4585.0,
+    "residual_naive": 972.0,
+    "abs_error_naive": 972.0
+  },
+  "worst_test_day": {
+    "hang": 1,
+    "date_target": "2012-10-29",
+    "thu_t1": "Thứ 2",
+    "cnt_t": 4459.0,
+    "cnt_thuc_te": 22.0,
+    "du_bao_lr": 6156.07,
+    "sai_so": -6134.07,
+    "abs_error": 6134.07,
+    "bien_dong_vs_ngay_t": -4437.0,
+    "weathersit_t1": 3,
+    "thoi_tiet_t1": "3 - Mưa / Tuyết nhẹ",
+    "temp_t1_c": 18.04,
+    "hum_t1_pct": 88.0,
+    "windspeed_t1_kmh": 24.0,
+    "holiday_t1": 0,
+    "workingday_t1": 1,
+    "nhan_xet_ngan": "Sụt giảm đột ngột (-4,437 so với ngày t); thời tiết rất xấu (mưa/tuyết/bão); gió mạnh (24.0 km/h)"
+  }
+}
